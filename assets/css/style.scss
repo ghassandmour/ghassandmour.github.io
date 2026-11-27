@@ -1,4 +1,287 @@
 ---
 ---
 
-@import "jekyll-theme-minimal";
+:root {
+  --bg:        #0f172a;
+  --bg-raised: #172033;
+  --line:      #243049;
+  --heading:   #e2e8f0;
+  --body:      #94a3b8;
+  --dim:       #64748b;
+  --accent:    #7cc0ee;
+  --accent-dim: rgba(124, 192, 238, 0.12);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation: none !important; transition: none !important; }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--body);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--heading); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--accent);
+  color: var(--bg);
+  padding: 0.75rem 1.25rem;
+  z-index: 10;
+}
+.skip:focus { left: 0; }
+
+/* ── shell: sticky panel left, content scrolls right ──────────────────── */
+
+.shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 5vw, 3rem);
+}
+
+@media (min-width: 1024px) {
+  .shell {
+    display: flex;
+    gap: 3rem;
+    justify-content: space-between;
+  }
+  .panel {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 46%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 6rem 0;
+  }
+  .content { width: 54%; padding: 6rem 0; }
+}
+
+.panel { padding: 3.5rem 0 1rem; }
+.content { padding: 1rem 0 0; }
+
+/* ── panel ────────────────────────────────────────────────────────────── */
+
+.portrait {
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 22%;
+  border: 1px solid var(--line);
+  margin: 0 0 1.5rem;
+}
+
+.name {
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--heading);
+  margin: 0;
+}
+.name a { color: inherit; text-decoration: none; }
+
+.role {
+  font-size: clamp(1.0625rem, 2vw, 1.25rem);
+  font-weight: 500;
+  color: var(--heading);
+  margin: 0.75rem 0 0;
+}
+
+.tagline {
+  max-width: 38ch;
+  margin: 1.25rem 0 0;
+  color: var(--body);
+}
+
+.nav { display: none; margin-top: 3.5rem; }
+
+@media (min-width: 1024px) {
+  .nav { display: block; }
+}
+
+.nav a {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 0.6rem 0;
+  color: var(--dim);
+  text-decoration: none;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nav__rule {
+  display: block;
+  width: 2rem;
+  height: 1px;
+  background: var(--dim);
+  transition: width 0.18s ease, background-color 0.18s ease;
+}
+
+.nav a:hover { color: var(--heading); }
+.nav a:hover .nav__rule { width: 4rem; background: var(--heading); }
+
+.socials {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 2.5rem 0 0;
+  font-size: 0.9375rem;
+}
+.socials a { color: var(--dim); text-decoration: none; }
+.socials a:hover { color: var(--accent); }
+
+/* ── content sections ─────────────────────────────────────────────────── */
+
+.section { margin-bottom: 5.5rem; scroll-margin-top: 2rem; }
+
+.section__label {
+  position: sticky;
+  top: 0;
+  background: rgba(15, 23, 42, 0.92);
+  backdrop-filter: blur(8px);
+  padding: 1rem 0;
+  margin: 0 0 1.5rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--heading);
+  z-index: 2;
+}
+
+@media (min-width: 1024px) {
+  .section__label { position: static; background: none; backdrop-filter: none; padding: 0; }
+}
+
+.section p { margin: 0 0 1rem; }
+.section strong { color: var(--heading); font-weight: 600; }
+.section a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.section a:hover { color: var(--heading); }
+
+/* ── entries: shared row pattern for projects and roles ───────────────── */
+
+.entry {
+  display: grid;
+  gap: 0.75rem 1.5rem;
+  padding: 1.25rem;
+  margin: 0 -1.25rem 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+@media (min-width: 768px) {
+  .entry { grid-template-columns: 8.5rem 1fr; }
+  .entry--project { grid-template-columns: 11rem 1fr; }
+}
+
+.entry:hover {
+  background: var(--bg-raised);
+  border-color: var(--line);
+}
+
+.entry__when {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--dim);
+  padding-top: 0.2rem;
+  text-transform: uppercase;
+}
+
+.entry__title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--heading);
+  margin: 0 0 0.5rem;
+  line-height: 1.35;
+}
+.entry__title a { color: inherit; text-decoration: none; }
+.entry:hover .entry__title a { color: var(--accent); }
+
+.entry__text { margin: 0 0 0.75rem; font-size: 0.9375rem; }
+
+.entry__thumb {
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 0.25rem;
+}
+
+.entry__finding {
+  font-size: 0.9375rem;
+  color: var(--heading);
+  font-weight: 500;
+  margin: 0 0 0.75rem;
+  padding-left: 0.875rem;
+  border-left: 2px solid var(--accent);
+}
+
+/* tech tags */
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+
+.tags li {
+  background: var(--accent-dim);
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* ── skills ───────────────────────────────────────────────────────────── */
+
+.skillset { margin-bottom: 1.5rem; }
+
+.skillset h3 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--heading);
+  margin: 0 0 0.35rem;
+}
+
+.skillset p { margin: 0; font-size: 0.9375rem; }
+
+/* ── footer ───────────────────────────────────────────────────────────── */
+
+.foot {
+  padding-bottom: 5rem;
+  font-size: 0.875rem;
+  color: var(--dim);
+}
+
+.foot p { margin: 0 0 0.75rem; }
+.foot__built { color: var(--dim); }

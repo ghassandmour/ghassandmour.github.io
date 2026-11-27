@@ -1,108 +1,222 @@
 ---
 layout: default
-title: Ghassan Al-Dmour
+title: Ghassan Al-Dmour — Supply Chain Analyst
 ---
 
-# Ghassan Al-Dmour
+<section id="about" class="section">
+  <h2 class="section__label">About</h2>
 
-**Supply Chain Analyst — demand planning, inventory, procurement and logistics analytics**
+  <p>
+    Seven years of operations experience preceded my move into analytics: inventory
+    monitoring and replenishment ordering for a commercial print operation, order
+    exception handling at <strong>Amazon</strong>, and vendor purchase order
+    coordination at <strong>Newman Windows &amp; Doors</strong>.
+  </p>
 
-Carlsbad, CA · [ghassandmour@gmail.com](mailto:ghassandmour@gmail.com) · +1 (442) 375-7990
-[LinkedIn](https://www.linkedin.com/in/ghassan-al-dmour-97b096315/) · [GitHub](https://github.com/ghassandmour)
+  <p>
+    That grounding shapes how I approach supply chain data. A missing delivery date
+    usually indicates a cancelled order rather than a data defect; a negative order
+    quantity usually indicates a return. Distinguishing genuine data quality issues
+    from normal business conditions is a substantial part of the work, and it is
+    difficult to do without having run the operation first.
+  </p>
 
-I turn supply chain data into decisions: how much to hold, what to pay, which suppliers to keep,
-and where cost is leaking. Seven years running operations — inventory replenishment, vendor
-purchasing and order fulfilment — now paired with Python, SQL and Power BI.
+  <p>
+    I hold an <strong>M.S. in Supply Chain Analytics</strong> from California State
+    University San Marcos and work in Python, SQL, Power BI and Excel. Each project
+    below addresses a question a planning or sourcing function would need to answer,
+    using real operational data.
+  </p>
+</section>
 
----
+<section id="projects" class="section">
+  <h2 class="section__label">Projects</h2>
 
-## Projects
+  <article class="entry entry--project">
+    <div>
+      <img class="entry__thumb"
+           src="{{ '/assets/img/projects/service_level_vs_price.png' | relative_url }}"
+           alt="Scatter plot of optimal service level against unit price">
+    </div>
+    <div>
+      <h3 class="entry__title">
+        <a href="https://github.com/ghassandmour/inventory-optimization">Safety Stock Economics</a>
+      </h3>
+      <p class="entry__finding">
+        8.4% fewer stockouts for the same inventory spend — or $562,000 a year freed
+        at equal service.
+      </p>
+      <p class="entry__text">
+        A blanket 95% service level is standard practice. Across 400,901 transaction
+        records and 283 make-to-stock SKUs, it proves misallocated at both ends of
+        the catalogue: low-value parts are under-protected, because buffering them costs
+        very little, while high-value, erratic parts are over-protected, because each
+        additional point of service on them is expensive. 221 SKUs should go up, 62 should come down.
+      </p>
+      <ul class="tags">
+        <li>Python</li><li>pandas</li><li>NumPy</li><li>SciPy</li><li>Inventory planning</li>
+      </ul>
+    </div>
+  </article>
 
-### [Safety Stock Economics](https://github.com/ghassandmour/inventory-optimization)
-**8.4% fewer stockouts for the same inventory spend — or $562,000 a year freed at equal service.**
+  <article class="entry entry--project">
+    <div>
+      <img class="entry__thumb"
+           src="{{ '/assets/img/projects/lateness_threshold.png' | relative_url }}"
+           alt="Bar chart of bad review rate by delivery lateness">
+    </div>
+    <div>
+      <h3 class="entry__title">
+        <a href="https://github.com/ghassandmour/supply-chain-sql">Olist Supply Chain Warehouse</a>
+      </h3>
+      <p class="entry__finding">
+        8% of orders arrive late and cause 34% of all bad reviews — and the damage
+        starts at day four.
+      </p>
+      <p class="entry__text">
+        A relational warehouse and SQL KPI layer built from nine raw operational
+        extracts: 99,441 orders, 1.55 million rows. Lateness is not a linear
+        problem. Orders one to three days late draw bad reviews 19% of the time; past
+        four days that triples to 61%, then flattens, as the customer has already
+        written the order off. That threshold identifies where expediting spend earns
+        a return and where it does not.
+      </p>
+      <ul class="tags">
+        <li>SQL</li><li>SQLite</li><li>Python</li><li>Schema design</li><li>KPI modelling</li>
+      </ul>
+    </div>
+  </article>
 
-A blanket 95% service level is standard practice. On 400,901 transaction records across 283
-make-to-stock SKUs, it turns out to be wrong at both ends of the catalogue: cheap parts are
-under-protected and expensive ones over-protected. Reallocating service levels by cost-efficiency
-removes 1,605 expected stockout units a year at no extra cost.
+  <article class="entry entry--project">
+    <div>
+      <img class="entry__thumb"
+           src="{{ '/assets/img/projects/accrual_exposure.png' | relative_url }}"
+           alt="Curve of freight spend still uninvoiced by days since shipment">
+    </div>
+    <div>
+      <h3 class="entry__title">
+        <a href="https://github.com/ghassandmour/freight-cost-analytics">Freight Cost Analytics</a>
+      </h3>
+      <p class="entry__finding">
+        At the 30-day close, 56% of freight spend is still uninvoiced — $1.49B of $2.67B.
+      </p>
+      <p class="entry__text">
+        208,799 shipments across nine transportation modes, three regions and five
+        manufacturing sites. Freight invoices arrive long after the goods move, so period-end
+        close occurs against a figure that is largely still unknown. The exposure is not
+        spread evenly: two ocean modes carry 84% of the spend and have the two longest
+        invoice lags, which makes this an ocean freight accrual problem rather than a
+        network-wide one.
+      </p>
+      <ul class="tags">
+        <li>Python</li><li>pandas</li><li>plotnine</li><li>Power BI</li><li>Cost analysis</li>
+      </ul>
+    </div>
+  </article>
+</section>
 
-![Optimal service level by unit price](assets/img/projects/service_level_vs_price.png)
+<section id="experience" class="section">
+  <h2 class="section__label">Experience</h2>
 
-*Python · pandas · NumPy · SciPy*
+  <article class="entry">
+    <p class="entry__when">2024 — 2025</p>
+    <div>
+      <h3 class="entry__title">Order Processing Coordinator · Newman Windows &amp; Doors</h3>
+      <p class="entry__text">
+        Coordinated 10–20 customer orders a week from contract review through vendor
+        ordering, delivery scheduling and installation hand-off. Placed and managed
+        purchase orders through Milgard's vendor portal, tracked confirmations and lead
+        times, and escalated delays to protect installation schedules. Redesigned the
+        sales contract template with sales and project management to cut incomplete
+        order details at intake.
+      </p>
+      <ul class="tags">
+        <li>Purchase orders</li><li>Vendor management</li><li>Order fulfilment</li>
+      </ul>
+    </div>
+  </article>
 
----
+  <article class="entry">
+    <p class="entry__when">2021 — 2024</p>
+    <div>
+      <h3 class="entry__title">Customer Service Associate · Amazon</h3>
+      <p class="entry__text">
+        Resolved 65–100 customer contacts a day covering orders, deliveries, returns and
+        accounts while holding quality scores above 95%. Investigated order and delivery
+        exceptions end to end, documented root causes, and coached teammates on
+        procedures and quality standards.
+      </p>
+      <ul class="tags">
+        <li>Order exceptions</li><li>Root cause analysis</li><li>Quality standards</li>
+      </ul>
+    </div>
+  </article>
 
-### [Olist Supply Chain Warehouse](https://github.com/ghassandmour/supply-chain-sql)
-**8% of orders arrive late. They generate 34% of all bad reviews — and the damage threshold is four days.**
+  <article class="entry">
+    <p class="entry__when">2014 — 2019</p>
+    <div>
+      <h3 class="entry__title">Printing &amp; Business Operations · Kazza Center</h3>
+      <p class="entry__text">
+        Monitored inventory of printing materials and operating supplies across a
+        high-volume commercial print operation, triggering replenishment orders to
+        prevent production stoppages. Processed and fulfilled customer print orders
+        including engineering drawings, blueprints and large-format promotional
+        materials, and delivered commercial projects for corporate clients.
+      </p>
+      <ul class="tags">
+        <li>Inventory monitoring</li><li>Replenishment</li><li>Production</li>
+      </ul>
+    </div>
+  </article>
 
-A relational warehouse and SQL KPI layer over nine raw operational extracts: 99,441 orders,
-1.55 million rows. Being one to three days late costs little. Past four days, the bad-review rate
-triples and never recovers — which tells an operations team exactly where expediting money
-should go.
+  <article class="entry">
+    <p class="entry__when">2019</p>
+    <div>
+      <h3 class="entry__title">Asset Management Intern · AB Invest</h3>
+      <p class="entry__text">
+        Screened company and operational data against investment criteria, shortlisting
+        20 hospitals for further evaluation.
+      </p>
+      <ul class="tags">
+        <li>Data screening</li><li>Research</li>
+      </ul>
+    </div>
+  </article>
+</section>
 
-![Bad reviews by delivery lateness](assets/img/projects/lateness_threshold.png)
+<section id="skills" class="section">
+  <h2 class="section__label">Skills &amp; Education</h2>
 
-*SQL · SQLite · Python · pandas*
+  <div class="skillset">
+    <h3>Analytics</h3>
+    <p>Python (pandas, NumPy, SciPy), SQL, advanced Excel including PivotTables, XLOOKUP and Power Query</p>
+  </div>
 
----
+  <div class="skillset">
+    <h3>Reporting</h3>
+    <p>Power BI, dashboard design, KPI definition, executive reporting</p>
+  </div>
 
-### [Freight Cost Analytics](https://github.com/ghassandmour/freight-cost-analytics)
-**At the 30-day close, 56% of freight spend has not yet been invoiced — $1.49B of $2.67B.**
+  <div class="skillset">
+    <h3>Planning &amp; sourcing</h3>
+    <p>Demand forecasting, exponential smoothing, forecast error evaluation, safety stock, reorder points, service-level optimisation, S&amp;OP inputs, supplier lead-time analysis</p>
+  </div>
 
-208,799 shipments across nine modes, three regions and five sites. Freight cost is impossible to
-budget against because the bill arrives long after the goods move. The exposure is not spread
-evenly: two ocean modes carry 84% of the spend and have the two longest invoice lags, so an
-accrual model covering those alone would close most of the gap.
+  <div class="skillset">
+    <h3>Operations</h3>
+    <p>Purchase order management, supplier follow-up, order fulfilment, discrepancy resolution, inventory replenishment</p>
+  </div>
 
-![Freight spend visibility after shipment](assets/img/projects/accrual_exposure.png)
+  <div class="skillset">
+    <h3>Education</h3>
+    <p>
+      M.S. Supply Chain Analytics, California State University San Marcos, 2026 — GPA 3.76<br>
+      B.S. Financial and Banking Sciences, University of Petra, Jordan, 2019
+    </p>
+  </div>
 
-*Python · pandas · plotnine · Power BI*
-
----
-
-## Skills
-
-**Analytics & reporting** — Python (pandas, NumPy, SciPy), SQL, advanced Excel (PivotTables, XLOOKUP, Power Query), Power BI, dashboard design, KPI definition
-
-**Planning & inventory** — demand forecasting, moving averages, exponential smoothing, forecast error evaluation, safety stock, reorder points, service-level optimisation
-
-**Procurement & logistics** — purchase order management, supplier follow-up, order fulfilment, discrepancy resolution, freight cost analysis
-
----
-
-## Experience
-
-### Newman Windows & Doors — Order Processing Coordinator
-*Carlsbad, CA · September 2024 – March 2025*
-
-- Coordinated 10–20 customer orders per week from contract review through vendor ordering, delivery scheduling and installation hand-off
-- Placed and managed purchase orders through Milgard's vendor portal, maintaining order accuracy across active jobs
-- Tracked vendor confirmations, lead times and shipment status; escalated delayed and incorrect orders to protect installation schedules
-- Redesigned the sales contract template with sales and project management, reducing incomplete order details at intake
-
-### Amazon — Customer Service Associate
-*Amman, Jordan · October 2021 – January 2024*
-
-- Resolved 65–100 customer contacts daily on orders, deliveries, returns and accounts while sustaining quality scores above 95%
-- Investigated order and delivery exceptions end to end and coached teammates on procedures and quality standards
-
-### Kazza Center — Printing & Business Operations Associate
-*Amman, Jordan · 2014 – 2019*
-
-- Monitored inventory of printing materials and operating supplies across a high-volume commercial print operation, triggering replenishment to prevent production stoppages
-- Processed and fulfilled customer print orders including engineering drawings, blueprints and large-format promotional materials
-
-### AB Invest — Asset Management Intern
-*Amman, Jordan · August – September 2019*
-
-- Screened company and operational data against investment criteria, shortlisting 20 hospitals for further evaluation
-
----
-
-## Education
-
-**M.S. Supply Chain Analytics** — California State University San Marcos, 2026 · GPA 3.76
-
-**B.S. Financial and Banking Sciences** — University of Petra, Jordan, 2019
-
-Arabic (native) · English (fluent)
+  <div class="skillset">
+    <h3>Languages</h3>
+    <p>Arabic (native), English (fluent)</p>
+  </div>
+</section>
