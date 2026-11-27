@@ -1,9 +1,9 @@
-title: Ghassan Al-Dmour Portfolio
+title: Ghassan Al-Dmour
 logo: /assets/img/logo.png
-description: Supply chain and Data Analytics Enthusiast 
-show_downloads: true
+description: Supply Chain Analyst — demand planning, inventory, procurement and logistics analytics
+show_downloads: false
 google_analytics:
 theme: jekyll-theme-minimal
 remote_theme: pages-themes/minimal@v0.2.0
 plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
+- jekyll-remote-theme
