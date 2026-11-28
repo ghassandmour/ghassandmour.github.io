@@ -6,7 +6,7 @@ Supply chain analytics work — demand planning, inventory, procurement and logi
 
 ## Projects featured
 
-- **[Safety Stock Economics](https://github.com/ghassandmour/inventory-optimization)** — 8.4% fewer stockouts at identical inventory spend
+- **[Safety Stock Economics](https://github.com/ghassandmour/inventory-optimization)** — 36.6% fewer stockouts at identical inventory spend
 - **[Olist Supply Chain Warehouse](https://github.com/ghassandmour/supply-chain-sql)** — what late delivery actually costs, in SQL
 - **[Freight Cost Analytics](https://github.com/ghassandmour/freight-cost-analytics)** — 56% of freight spend uninvoiced at month-end close
 
