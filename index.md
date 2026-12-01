@@ -35,8 +35,8 @@ title: Ghassan Al-Dmour — Supply Chain Analyst
   <article class="entry entry--project">
     <div>
       <img class="entry__thumb"
-           src="{{ '/assets/img/projects/service_level_vs_price.png' | relative_url }}"
-           alt="Scatter plot of optimal service level against unit price">
+           src="{{ '/assets/img/projects/service_level_by_band.png' | relative_url }}"
+           alt="Optimal service level by price band, against the blanket 95% target">
     </div>
     <div>
       <h3 class="entry__title">
