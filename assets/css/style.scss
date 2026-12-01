@@ -241,7 +241,7 @@ a { color: var(--heading); }
   border-left: 2px solid var(--accent);
 }
 
-/* dashboard screenshots: a small strip under a project entry */
+/* dashboard screenshot under a project entry */
 
 .shots__label {
   font-size: 0.75rem;
@@ -252,13 +252,11 @@ a { color: var(--heading); }
   margin: 1rem 0 0.5rem;
 }
 
-.shots {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.5rem;
+.shot {
+  margin: 0;
 }
 
-.shots img {
+.shot img {
   width: 100%;
   display: block;
   border-radius: 4px;
@@ -267,10 +265,13 @@ a { color: var(--heading); }
   transition: border-color 0.18s ease;
 }
 
-.shots a:hover img { border-color: var(--accent); }
+.shot a:hover img { border-color: var(--accent); }
 
-@media (max-width: 600px) {
-  .shots { grid-template-columns: 1fr; }
+.shot figcaption {
+  font-size: 0.8125rem;
+  color: var(--dim);
+  margin-top: 0.5rem;
+  line-height: 1.5;
 }
 
 /* tech tags */

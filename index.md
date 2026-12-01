@@ -112,20 +112,16 @@ title: Ghassan Al-Dmour — Supply Chain Analyst
         <li>Python</li><li>pandas</li><li>plotnine</li><li>Power BI</li><li>Cost analysis</li>
       </ul>
       <p class="shots__label">Power BI dashboard</p>
-      <div class="shots">
+      <figure class="shot">
         <a href="{{ '/assets/img/dashboard/powerbi_overview.png' | relative_url }}">
           <img src="{{ '/assets/img/dashboard/powerbi_overview.png' | relative_url }}"
-               alt="Dashboard overview page: spend by mode and region with per-city cards">
+               alt="Dashboard overview page: spend by mode and region with per-city invoice and delay cards">
         </a>
-        <a href="{{ '/assets/img/dashboard/powerbi_delay_analysis.png' | relative_url }}">
-          <img src="{{ '/assets/img/dashboard/powerbi_delay_analysis.png' | relative_url }}"
-               alt="Dashboard delay analysis page: average delay by mode with distributions">
-        </a>
-        <a href="{{ '/assets/img/dashboard/powerbi_forecast.png' | relative_url }}">
-          <img src="{{ '/assets/img/dashboard/powerbi_forecast.png' | relative_url }}"
-               alt="Dashboard forecasting page: monthly cost with a 12-month forecast">
-        </a>
-      </div>
+        <figcaption>
+          Overview page. Three more — delay analysis, forecasting by mode, and definitions — are in
+          <a href="https://github.com/ghassandmour/freight-cost-analytics#the-dashboard">the repo</a>.
+        </figcaption>
+      </figure>
     </div>
   </article>
 </section>
