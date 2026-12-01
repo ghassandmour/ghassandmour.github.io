@@ -241,6 +241,38 @@ a { color: var(--heading); }
   border-left: 2px solid var(--accent);
 }
 
+/* dashboard screenshots: a small strip under a project entry */
+
+.shots__label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--dim);
+  margin: 1rem 0 0.5rem;
+}
+
+.shots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.shots img {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+  border: 1px solid var(--line);
+  background: #fff;
+  transition: border-color 0.18s ease;
+}
+
+.shots a:hover img { border-color: var(--accent); }
+
+@media (max-width: 600px) {
+  .shots { grid-template-columns: 1fr; }
+}
+
 /* tech tags */
 
 .tags {

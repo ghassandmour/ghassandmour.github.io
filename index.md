@@ -90,8 +90,8 @@ title: Ghassan Al-Dmour — Supply Chain Analyst
   <article class="entry entry--project">
     <div>
       <img class="entry__thumb"
-           src="{{ '/assets/img/projects/accrual_exposure.png' | relative_url }}"
-           alt="Curve of freight spend still uninvoiced by days since shipment">
+           src="{{ '/assets/img/projects/mode_share.png' | relative_url }}"
+           alt="Share of shipments against share of freight spend, by transport family">
     </div>
     <div>
       <h3 class="entry__title">
@@ -111,6 +111,21 @@ title: Ghassan Al-Dmour — Supply Chain Analyst
       <ul class="tags">
         <li>Python</li><li>pandas</li><li>plotnine</li><li>Power BI</li><li>Cost analysis</li>
       </ul>
+      <p class="shots__label">Power BI dashboard</p>
+      <div class="shots">
+        <a href="{{ '/assets/img/dashboard/powerbi_overview.png' | relative_url }}">
+          <img src="{{ '/assets/img/dashboard/powerbi_overview.png' | relative_url }}"
+               alt="Dashboard overview page: spend by mode and region with per-city cards">
+        </a>
+        <a href="{{ '/assets/img/dashboard/powerbi_delay_analysis.png' | relative_url }}">
+          <img src="{{ '/assets/img/dashboard/powerbi_delay_analysis.png' | relative_url }}"
+               alt="Dashboard delay analysis page: average delay by mode with distributions">
+        </a>
+        <a href="{{ '/assets/img/dashboard/powerbi_forecast.png' | relative_url }}">
+          <img src="{{ '/assets/img/dashboard/powerbi_forecast.png' | relative_url }}"
+               alt="Dashboard forecasting page: monthly cost with a 12-month forecast">
+        </a>
+      </div>
     </div>
   </article>
 </section>
